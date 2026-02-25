@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart QR Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QR Generator -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+    <!-- QR Scanner -->
+    <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+<body>
+
+    <link rel="stylesheet" href="style.css">
+<div class="container">
+    <h2>Smart Attendance System</h2>
+
+    <!-- ADMIN PANEL -->
+    <div class="admin-panel">
+        <h3>Admin Panel</h3>
+        <button onclick="generateQR()">Generate Class QR</button>
+        <div id="qrcode"></div>
+    </div>
+
+    <hr>
+
+    <!-- STUDENT PANEL -->
+    <div class="student-panel">
+        <h3>Student Panel</h3>
+        <input type="text" id="studentId" placeholder="Enter Student ID">
+        <br><br>
+        <button onclick="startScanner()">Scan QR</button>
+        <div id="reader" style="width:300px;"></div>
+    </div>
+
+    <hr>
+
+    <button onclick="downloadCSV()">Download Report</button>
+    <button onclick="clearAttendance()">Clear All</button>
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+    <h3>Attendance List</h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student ID</th>
+                <th>Time</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="attendanceTable"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
